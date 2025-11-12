@@ -23,6 +23,7 @@
 |0.0.21|Dodan opis arhitekture i podaci o deploymentu ([ba5b86c](https://github.com/vhrabar/BullBear/wiki/4.-Arhitektura-i-dizajn-sustava/ba5b86c7e87ab0047f1c2b7e16cf92977408f262)) | Vedran Hrabar | 6.11.2025|
 |0.0.22| Dodani opisi upotrijebljenih protokola ([6d2f730](https://github.com/vhrabar/BullBear/wiki/4.-Arhitektura-i-dizajn-sustava/6d2f730110d7867c50b30b78bf77c17035bb636b)) | Vedran Hrabar| 6.11.2025.|
 |0.0.23| Dodan opis UC obrazaca ([93f7eaa](https://github.com/vhrabar/BullBear/wiki/3.-Specifikacija-zahtjeva-sustava/93f7eaacb6c01e133cf9d50ff2e5a4720e93c873)) | Vedran Hrabar |7.11.2025.|
+|0.0.24| nicijalna verzija AI sekcije ([d0146b6](https://github.com/vhrabar/BullBear/wiki/C.-Uporaba-Alata-Umjetne-inteligencije/d0146b6b7784db86a19ce54e8fe7b046f2606328))| Vedran Hrabar|12.11.2025.|
 
 
 
