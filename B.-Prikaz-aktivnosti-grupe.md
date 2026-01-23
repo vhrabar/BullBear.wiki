@@ -35,34 +35,34 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 
-|Stavka|Vedran Hrabar|
-|----------------------|---|
-| Upravljanje projektom |10h |
-| Opis projektnog zadatka | 2h |
-| Funkcionalni zahtjevi | 2h |
-| Opis pojedinih obrazaca | 0h |
-| Dijagram obrazaca | 0h|
-| Sekvencijski dijagrami | 1h |
-| Opis ostalih zahtjeva | 0h|
-| Arhitektura i dizajn sustava | 1h|
-| Baza podataka | 2h |
-| Dijagram razreda | 3h |
-| Dijagram stanja | 0h |
-| Dijagram aktivnosti | 0h|
-| Dijagram komponenti | 0h |
-| Korištene tehnologije i alati | 0h |
-| Ispitivanje programskog rješenja | 10h |
-| Dijagram razmještaja | 0h|
-| Upute za puštanje u pogon | 1h|
-| Dnevnik sastajanja | 1.5h|
-| Zaključak i budući rad | 0.5h |
-| Popis literature | 0.5h |
-| izrada baze podataka | 10 min |
-| spajanje s bazom podataka | 10  min|
-| izrada prezentacije | 0h |
-|frontend | 15h |
-|backend| 100 h |
-|scheduler| 10 h |
+|Stavka|Vedran Hrabar|Luka Varga|
+|----------------------|---|---|
+| Upravljanje projektom |10h | 0h |
+| Opis projektnog zadatka | 2h | 0h |
+| Funkcionalni zahtjevi | 2h | 0h |
+| Opis pojedinih obrazaca | 0h | 0h |
+| Dijagram obrazaca | 0h| 1.5h |
+| Sekvencijski dijagrami | 1h | 0h |
+| Opis ostalih zahtjeva | 0h| 0h|
+| Arhitektura i dizajn sustava | 1h| 0h|
+| Baza podataka | 2h | 0h |
+| Dijagram razreda | 3h | 0h |
+| Dijagram stanja | 0h | 0h |
+| Dijagram aktivnosti | 0h| 0h |
+| Dijagram komponenti | 0h | 0h |
+| Korištene tehnologije i alati | 0h | 1.5h |
+| Ispitivanje programskog rješenja | 10h | 3h |
+| Dijagram razmještaja | 0h| 0h|
+| Upute za puštanje u pogon | 1h| 0h|
+| Dnevnik sastajanja | 1.5h| 0h|
+| Zaključak i budući rad | 0.5h | 0h |
+| Popis literature | 0.5h | 0h |
+| izrada baze podataka | 10 min | 0h |
+| spajanje s bazom podataka | 10  min| 0h|
+| izrada prezentacije | 0h | 0h |
+|frontend | 15h | 35h |
+|backend| 100 h | 0h |
+|scheduler| 10 h | 0h |
 
 
 
