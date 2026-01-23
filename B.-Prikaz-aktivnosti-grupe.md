@@ -1,38 +1,42 @@
-TO DO 
+Dnevnik sastajanja
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
+## ([Nulti sastanak](https://github.com/vhrabar/BullBear/issues/9))
+Prisustvovali:
+- Antun SIlov (@AntunSilov )
+-  Leon Zorko (@LeonZorko )
+- Viktor Lazić (@ViktorLazic3 )
+- Luka Varga (@MegaNoris )
+- Vedran Radojčič (@VedranRadojcic ) [remote]
+- Vedran Hrabar (@vhrabar )
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+Odluke:
+- usuglašena tema
+- odabran voditelja tima (@vhrabar )
+- Antun Silov (@AntunSilov ) zadužen za kreaciju Discord servera
+
+
+## ([Treći sastanak](https://github.com/vhrabar/BullBear/issues/32))
+Prisustvovali:
+ - Antun Silov (@AntunSilov ) [remote]
+ - Leon Zorko (@LeonZorko ) [remote]
+ - Viktor Lazić (@ViktorLazic3 )[remote]
+ - Luka Varga (@MegaNoris ) [remote]
+ - Vedran Radojčič (@VedranRadojcic ) [remote]
+ - Vedran Hrabar (@vhrabar )[remote]
+
+Odluke:
+
+- Antun Silov (@AntunSilov )  i Vedran Hrabar (@vhrabar) zaduženi za Djnago-REST API obrasca za simuliranu trgovinu instrumentima
+- Leon Zorko (@LeonZorko ), Viktor Lazić (@ViktorLazic3 ) i  Luka Varga (@MegaNoris ) zaduženi za REACT view portofolia
+- Leon Zorko (@LeonZorko ), Viktor Lazić (@ViktorLazic3 ) i  Vedran Radojčič (@VedranRadojcic ) zaduženi za REACT view obrasca za trgovinu
+
+
+
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 
 |Stavka|Vedran Hrabar|Luka Varga|
